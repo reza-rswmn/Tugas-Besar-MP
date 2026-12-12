@@ -1,17 +1,26 @@
-# tubes
+# Tugas Besar Mobile Programming
 
-A new Flutter project.
+Repository ini merupakan tempat penyimpanan source code Tugas Besar mata kuliah Mobile Programming yang dikembangkan menggunakan Flutter dan bahasa pemrograman Dart.
 
-## Getting Started
+## Teknologi yang Digunakan
+- Flutter
+- Dart
+- Visual Studio Code
 
-This project is a starting point for a Flutter application.
+## Struktur Project
+- `lib/` - Source code aplikasi.
+- `android/` - Konfigurasi aplikasi Android.
+- `test/` - File pengujian aplikasi.
+- `pubspec.yaml` - Konfigurasi project dan dependensi.
 
-A few resources to get you started if this is your first Flutter project:
+## Cara Menjalankan Project
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Jalankan perintah berikut melalui terminal:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
+
+## Tujuan
+Repository ini digunakan untuk menyimpan dan mengelola source code Tugas Besar Mobile Programming.
